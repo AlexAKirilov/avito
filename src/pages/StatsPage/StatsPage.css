@@ -1,0 +1,38 @@
+.periodSelector {
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.metricsContainer {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.metricCard {
+  flex: 1;
+  min-width: 200px;
+}
+
+.chartsContainer {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.activityChart {
+  flex: 2;
+  padding: 16px;
+}
+
+.decisionsChart {
+  flex: 1;
+  padding: 16px;
+}
+
+.categoriesChart {
+  padding: 16px;
+}
+
+

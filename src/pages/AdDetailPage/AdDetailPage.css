@@ -1,0 +1,20 @@
+.contentContainer {
+  display: flex;
+  gap: 16px;
+}
+
+.leftColumn {
+  flex: 2;
+}
+
+.rightColumn {
+  flex: 1;
+}
+
+.navigationButtons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+

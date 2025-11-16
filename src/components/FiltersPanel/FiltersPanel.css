@@ -1,0 +1,28 @@
+.filters {
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.filtersContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filtersRow {
+  display: flex;
+  gap: 16px;
+}
+
+.priceInput {
+  width: 120px;
+}
+
+.sortSelect {
+  width: 150px;
+}
+
+.orderSelect {
+  width: 120px;
+}
+
